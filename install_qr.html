@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RemindersApp - Install on iPad</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+        }
+        .app-icon {
+            width: 120px;
+            height: 120px;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            border-radius: 25px;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+        }
+        .qr-section {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 30px;
+            margin: 30px 0;
+            color: #333;
+        }
+        .qr-code {
+            width: 300px;
+            height: 300px;
+            margin: 20px auto;
+            background: white;
+            border-radius: 15px;
+            border: 3px solid #ddd;
+            overflow: hidden;
+        }
+        .method {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 25px;
+            margin: 20px 0;
+            text-align: left;
+        }
+        .method h3 {
+            color: #4ecdc4;
+            margin-top: 0;
+        }
+        .step {
+            background: rgba(0, 0, 0, 0.2);
+            border-radius: 10px;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #4ecdc4;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #ff6b6b, #4ecdc4);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 25px;
+            margin: 10px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+        }
+        .warning {
+            background: rgba(255, 193, 7, 0.2);
+            border: 2px solid #ffc107;
+            border-radius: 10px;
+            padding: 15px;
+            margin: 20px 0;
+        }
+        .feature-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+        .feature-item {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: center;
+        }
+        .emoji {
+            font-size: 2em;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="app-icon">📝</div>
+        <h1>RemindersApp for iPad</h1>
+        <p style="font-size: 1.2em; opacity: 0.9;">Advanced iOS Reminders with Smart Notifications</p>
+
+        <div class="qr-section">
+            <h2 style="color: #333; margin-top: 0;">📱 Scan QR Code to Access</h2>
+            <div class="qr-code">
+                <img src="https://api.qrserver.com/v1/create-qr-code/?size=294x294&data=https://github.com/AquaCheese/reminders" 
+                     alt="QR Code for RemindersApp" 
+                     style="width: 100%; height: 100%; object-fit: cover;">
+            </div>
+            <p style="color: #666;">Scan with your iPad camera or QR scanner</p>
+            <p style="color: #333; font-weight: bold;">Repository: github.com/AquaCheese/reminders</p>
+        </div>
+
+        <div class="warning">
+            <h3>⚠️ Important Installation Notes</h3>
+            <p>This is a native iOS app that requires compilation. You cannot install it directly from a browser like a web app. Choose one of the methods below:</p>
+        </div>
+
+        <div class="method">
+            <h3>🚀 Method 1: Direct Xcode Installation (Recommended)</h3>
+            <div class="step">
+                <strong>Step 1:</strong> You need a Mac with Xcode 15.0+ installed
+            </div>
+            <div class="step">
+                <strong>Step 2:</strong> Download the project from GitHub (scan QR code above)
+            </div>
+            <div class="step">
+                <strong>Step 3:</strong> Open RemindersApp.xcodeproj in Xcode
+            </div>
+            <div class="step">
+                <strong>Step 4:</strong> Connect your iPad via USB cable
+            </div>
+            <div class="step">
+                <strong>Step 5:</strong> Select your iPad as destination and press ▶️ to build & install
+            </div>
+            <p><strong>Requirements:</strong> Free Apple Developer Account, Mac with Xcode</p>
+        </div>
+
+        <div class="method">
+            <h3>✈️ Method 2: TestFlight Distribution</h3>
+            <div class="step">
+                <strong>Step 1:</strong> Install TestFlight app from App Store
+            </div>
+            <div class="step">
+                <strong>Step 2:</strong> Request TestFlight invitation from developer
+            </div>
+            <div class="step">
+                <strong>Step 3:</strong> Accept invitation and install RemindersApp
+            </div>
+            <p><strong>Requirements:</strong> TestFlight invitation from app developer</p>
+        </div>
+
+        <div class="method">
+            <h3>🌐 Method 3: Alternative - Web-Based Demo</h3>
+            <div class="step">
+                <strong>Option:</strong> While waiting for iOS installation, you can view the source code and screenshots on GitHub
+            </div>
+            <p><strong>Note:</strong> This shows the code and documentation, not the running app</p>
+        </div>
+
+        <h2>✨ App Features</h2>
+        <div class="feature-grid">
+            <div class="feature-item">
+                <div class="emoji">🔔</div>
+                <h4>Smart Notifications</h4>
+                <p>Precise timing & interactive actions</p>
+            </div>
+            <div class="feature-item">
+                <div class="emoji">📅</div>
+                <h4>Recurring Reminders</h4>
+                <p>Daily, weekly, monthly patterns</p>
+            </div>
+            <div class="feature-item">
+                <div class="emoji">🏷️</div>
+                <h4>Categories & Tags</h4>
+                <p>Organize with custom categories</p>
+            </div>
+            <div class="feature-item">
+                <div class="emoji">🎨</div>
+                <h4>Customizable</h4>
+                <p>8 color themes & custom icons</p>
+            </div>
+            <div class="feature-item">
+                <div class="emoji">📊</div>
+                <h4>Priority System</h4>
+                <p>4 priority levels with indicators</p>
+            </div>
+            <div class="feature-item">
+                <div class="emoji">🔍</div>
+                <h4>Smart Search</h4>
+                <p>Filter by date, category, priority</p>
+            </div>
+        </div>
+
+        <div style="margin: 40px 0;">
+            <a href="https://github.com/AquaCheese/reminders" class="btn" target="_blank">📥 View on GitHub</a>
+            <a href="https://api.qrserver.com/v1/create-qr-code/?size=600x600&data=https://github.com/AquaCheese/reminders" class="btn" target="_blank">🔍 Large QR Code</a>
+        </div>
+
+        <div style="margin-top: 40px; opacity: 0.8; font-size: 0.9em;">
+            <p><strong>Built with:</strong> SwiftUI • Core Data • UserNotifications • iOS 17.0+</p>
+            <p><strong>Compatible with:</strong> iPhone • iPad • iPod touch</p>
+            <p><strong>License:</strong> MIT • Free & Open Source</p>
+        </div>
+    </div>
+
+    <script>
+        // Auto-refresh QR code if it fails to load
+        document.addEventListener('DOMContentLoaded', function() {
+            const qrImage = document.querySelector('.qr-code img');
+            qrImage.onerror = function() {
+                console.log('QR code failed to load, retrying...');
+                setTimeout(() => {
+                    this.src = this.src + '&t=' + Date.now();
+                }, 2000);
+            };
+        });
+    </script>
+</body>
+</html>
